@@ -1,4 +1,4 @@
-1. Basics   
+1. Home
 2. User Management    
 2.1 Add New User  
 2.2 Update User  
