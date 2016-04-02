@@ -14,8 +14,7 @@ On the sidebar, select the **Logout** button to logout of the system.
 [[images/Logout.PNG|alt=Logout]]
 
 ##Dashboard
-The **Dashboard** is a handy navigation feature for quick access to company and team/region metrics. 
+The **Dashboard** is a handy navigation feature for quick access to company and team/region metrics. It can be accessed by selecting **Dashboard** from the sidebar.  
 
 [[images/Dashboard.PNG|alt=Dashboard]]
 
-It can be accessed by selecting **Dashboard** from the sidebar.
