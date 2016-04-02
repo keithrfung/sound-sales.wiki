@@ -1,8 +1,4 @@
-1. Basics  
-1.1 Getting Around  
-1.2 Logging In  
-1.3 Logging Out  
-1.4 Dashboard  
+1. Basics   
 2. User Management    
 2.1 Add New User  
 2.2 Update User  
