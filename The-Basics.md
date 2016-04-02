@@ -1,4 +1,3 @@
-#The Basics
 ##Getting Around
 Sound Sales has a sidebar navigation system. Click an item on the sidebar on the right to navigate the system. If you can’t remember what you want, use the search bar to filter.
 
