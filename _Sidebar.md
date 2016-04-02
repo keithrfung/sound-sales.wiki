@@ -1,6 +1,6 @@
-1. Home
-2. User Management    
-3. Client Management  
-4. Team/Region Management  
-5. Sales  
-6. Accounting  
+[1. Home](https://github.com/keithrfung/sound-sales/wiki/Home)  
+[2. User Management](https://github.com/keithrfung/sound-sales/wiki/User-Management)      
+[3. Client Management](https://github.com/keithrfung/sound-sales/wiki/Client-Management)    
+[4. Region Management](https://github.com/keithrfung/sound-sales/wiki/Region-Management)    
+[5. Sales](https://github.com/keithrfung/sound-sales/wiki/Sales)    
+[6. Accounting](https://github.com/keithrfung/sound-sales/wiki/Accounting)    
