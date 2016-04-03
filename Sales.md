@@ -21,8 +21,9 @@ Fill in the form with the updated sale information. When complete, click the **S
 [[images/Confirmation.PNG]]
 
 #View Ranking
-Not Available
+To view your ranking, first select **View Reports**. Then select **Sales Ranking** to navigate to the ranking list.
 
+[[images/SalesRanking.PNG]]
 
 #View Commissions
 Navigate to the **Dashboard** using the sidebar. 
