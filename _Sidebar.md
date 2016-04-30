@@ -1,6 +1,4 @@
-[Home](https://github.com/keithrfung/sound-sales/wiki/Home)
-
-**User Guide**
+**[User Guide](https://github.com/keithrfung/sound-sales/wiki/Home)**
 
 1. [User Management](https://github.com/keithrfung/sound-sales/wiki/User-Management)      
 2. [Client Management](https://github.com/keithrfung/sound-sales/wiki/Client-Management)    
