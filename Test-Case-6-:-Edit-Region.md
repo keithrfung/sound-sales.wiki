@@ -2,7 +2,7 @@
 
 A user will ...
 
-> User Story 1: As Accounting, I want to update a sales region so I can change region details
+> User Story 8: As Accounting, I want to update a sales region so I can change region details
 
 ### Procedure
 
