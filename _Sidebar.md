@@ -9,7 +9,7 @@
 5. [Accounting](https://github.com/keithrfung/sound-sales/wiki/Accounting)    
 
 
-**Test Cases**
+**[Test Cases](https://github.com/keithrfung/sound-sales/wiki/Test-Cases)**
 
 1. [Add User](https://github.com/keithrfung/sound-sales/wiki/Test-Case-1-:-Add-User)
 2. [Add Sale](https://github.com/keithrfung/sound-sales/wiki/Test-Case-2-:-Add-Sale)
