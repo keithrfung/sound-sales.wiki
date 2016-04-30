@@ -1,0 +1,1 @@
+As a Sales Person, I want to view my sales ranking so I can work competitively
