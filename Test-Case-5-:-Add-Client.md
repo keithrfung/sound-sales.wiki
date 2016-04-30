@@ -2,7 +2,7 @@
 
 A user will ...
 
-> User Story 1: As Accountant, I want to add a new client so I can keep track of clients
+> User Story 5: As Accountant, I want to add a new client so I can keep track of clients
 
 ### Procedure
 
