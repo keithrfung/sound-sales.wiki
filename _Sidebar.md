@@ -9,6 +9,12 @@
 [5. Accounting](https://github.com/keithrfung/sound-sales/wiki/Accounting)    
 
 
-**Testing**
-
-
+**Test Cases**
+[TC 1. Add User](https://github.com/keithrfung/sound-sales/wiki/Test-Case-1-%3A-Add-User)
+[TC 2. Add Sale](https://github.com/keithrfung/sound-sales/wiki/Test-Case-2-%3A-Add-Sale)
+[TC 3. Edit Sale]()
+[TC 4. Add User]()
+[TC 5. Add User]()
+[TC 6. Add User]()
+[TC 7. Add User]()
+[TC 8. Add User]()
