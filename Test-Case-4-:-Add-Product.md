@@ -2,7 +2,7 @@
 
 A user will ...
 
-> User Story 1: As Accounting, I want to add a new product types so we can set product type specific commission rates
+> User Story 21: As Accounting, I want to add a new product types so we can set product type specific commission rates
 
 ### Procedure
 
