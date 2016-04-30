@@ -2,7 +2,7 @@
 
 A user will ...
 
-> User Story 1: As a Sales Person, I want to view my commissions so I can check my progress
+> User Story 17: As a Sales Person, I want to view my commissions so I can check my progress
 
 ### Procedure
 
