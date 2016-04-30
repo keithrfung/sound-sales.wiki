@@ -1,0 +1,1 @@
+As Accountant, I want to add a new client so I can keep track of clients
