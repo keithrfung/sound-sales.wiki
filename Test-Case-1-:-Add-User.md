@@ -8,8 +8,8 @@ A user will login to Harry HumanResources and add a user to the system.
 
 *PreCondition: Ideally, user does not exist in system* 
 
-1. Step 1 *Input Data*
-2. Step 2
+1. Fill in field Name *Input Data["Fake Name"]*
+2. Fill in filed Name *Input Data["Fake Name"]*
 
 *Post Condition - See Expected Result*
 
