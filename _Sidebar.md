@@ -11,12 +11,11 @@
 
 **Test Cases**
 
-
-1. [Add User](https://github.com/keithrfung/sound-sales/wiki/Test-Case-1-%3A-Add-User)
-2. [Add Sale](https://github.com/keithrfung/sound-sales/wiki/Test-Case-2-%3A-Add-Sale)
-3. [Edit Sale]()
-4. [Add Product]()
-5. [Add Client]()
-6. [View Regions]()
-7. [View Commissions]()
-8. [View Ranking]()
+1. [Add User](https://github.com/keithrfung/sound-sales/wiki/Test-Case-1-:-Add-User)
+2. [Add Sale](https://github.com/keithrfung/sound-sales/wiki/Test-Case-2-:-Add-Sale)
+3. [Edit Sale](https://github.com/keithrfung/sound-sales/wiki/Test-Case-3-:-Edit-Sale)
+4. [Add Product](https://github.com/keithrfung/sound-sales/wiki/Test-Case-4-:-Add-Product)
+5. [Add Client](https://github.com/keithrfung/sound-sales/wiki/Test-Case-5-:-Add-Client)
+6. [View Regions](https://github.com/keithrfung/sound-sales/wiki/Test-Case-6-:-View-Regional-Sales)
+7. [View Commissions](https://github.com/keithrfung/sound-sales/wiki/Test-Case-7-:-View-Commissions)
+8. [View Ranking](https://github.com/keithrfung/sound-sales/wiki/Test-Case-8-:-View-Ranking)
