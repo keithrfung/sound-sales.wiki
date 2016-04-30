@@ -10,6 +10,7 @@
 
 
 **Test Cases**
+
 [1. Add User](https://github.com/keithrfung/sound-sales/wiki/Test-Case-1-%3A-Add-User)
 [2. Add Sale](https://github.com/keithrfung/sound-sales/wiki/Test-Case-2-%3A-Add-Sale)
 [3. Edit Sale]()
