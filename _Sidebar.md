@@ -16,6 +16,6 @@
 3. [Edit Sale](https://github.com/keithrfung/sound-sales/wiki/Test-Case-3-:-Edit-Sale)
 4. [Add Product](https://github.com/keithrfung/sound-sales/wiki/Test-Case-4-:-Add-Product)
 5. [Add Client](https://github.com/keithrfung/sound-sales/wiki/Test-Case-5-:-Add-Client)
-6. [View Regional Sales](https://github.com/keithrfung/sound-sales/wiki/Test-Case-6-:-View-Regional-Sales)
+6. [Add Region](https://github.com/keithrfung/sound-sales/wiki/Test-Case-6-:-View-Regional-Sales)
 7. [View Commissions](https://github.com/keithrfung/sound-sales/wiki/Test-Case-7-:-View-Commissions)
 8. [View Ranking](https://github.com/keithrfung/sound-sales/wiki/Test-Case-8-:-View-Ranking)
