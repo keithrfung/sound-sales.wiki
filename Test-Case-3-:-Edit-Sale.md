@@ -2,7 +2,7 @@
 
 A user will ...
 
-> User Story 1: As a Sales Person, I want to update a sale so I correct my mistakes
+> User Story 15: As a Sales Person, I want to update a sale so I correct my mistakes
 
 ### Procedure
 
