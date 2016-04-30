@@ -2,7 +2,7 @@
 
 A user will ...
 
-> User Story 1: As a Sales Person, I want to add a new sale so I can get commission
+> User Story 14: As a Sales Person, I want to add a new sale so I can get commission
 
 ### Procedure
 
