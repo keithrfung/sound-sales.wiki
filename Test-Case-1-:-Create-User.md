@@ -2,8 +2,6 @@
 
 > As Human Resources, I want to add new users so that users can complete their tasks
 
-___
-
 **Steps**
 
 1. Step 1
