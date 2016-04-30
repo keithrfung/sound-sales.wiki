@@ -1,0 +1,1 @@
+As a Sales Manager, I want to view my regions total commissions so I can review their progress
