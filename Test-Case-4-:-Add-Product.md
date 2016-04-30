@@ -1,0 +1,1 @@
+As Accounting, I want to add a new product types so we can set product type specific commission rates
