@@ -4,7 +4,7 @@ A user will login to Harry HumanResources and add a user to the system.
 
 > User Story 1: As Human Resources, I want to add new users so that users can complete their tasks
 
-### Testing Procedure
+### Procedure
 
 *PreCondition: Ideally, user does not exist in system* 
 
