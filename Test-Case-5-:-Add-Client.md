@@ -6,8 +6,6 @@ A user will ...
 
 ### Procedure
 
-### Procedure
-
 **PreCondition -** (1) Tester must be logged out. 
 
 1. Navigate to **[Sound Sales Site](https://sound-sales.herokuapp.com)**
