@@ -20,6 +20,6 @@ A user will ...
 **Post Condition -** *See Expected Result*
 
 ###Expected Result
-Region should be modified. 
+Region should be modified. There will be a confirmation and page to display the region. The information should match your input. 
 
 **INSERT IMAGE**
