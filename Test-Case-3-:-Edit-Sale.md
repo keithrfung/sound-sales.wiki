@@ -14,19 +14,16 @@ A user will ...
 
 **INSERT IMAGE**
 
-4. Select **Add Sale**
-5. Select **Product** of '' ; Price should update to ''
-6. Enter **Quantity** as 5; Subtotal should update to ''
-6. Enter **Tax** as 5% ; Total should update to ''
-9. Select **Payment Type** of 'Credit Card'
-10. Set 'Sales Date' to current date and time
-11. Click **Save**
+4. Select **View Sales**
+5. Select Edit on sale created in TC 2; Use date to verify
+6. Edit **Quantity** to 10 ; Subtotal should update to '', Total should update to ''
+7. Click **Save**
 
 **INSERT IMAGE**
 
 **Post Condition -** *See Expected Result*
 
 ###Expected Result
-Sale should be added. There will be a confirmation and page to display the sale. The information should match your input. 
+Sale should be modified. There will be a confirmation and page to display the sale. The information should match your input. 
 
 **INSERT IMAGE**
