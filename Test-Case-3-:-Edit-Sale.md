@@ -1,6 +1,6 @@
 ###Description
 
-A user will ...
+A user will edit their existing sale from TC2
 
 > User Story 15: As a Sales Person, I want to update a sale so I correct my mistakes
 
