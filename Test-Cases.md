@@ -1,4 +1,4 @@
-Welcome Tester to Sound Sales. To begin testing, view the 8 Test Cases (TC) below to be completed. Follow the steps in each document and mark down your success in test case handout. These tests can be completed in the order of your choosing.
+Welcome Tester to Sound Sales. To begin testing, view the 8 Test Cases (TC) below to be completed. Follow the steps in each document and mark down your success in test case handout. These tests are designed to be completed in order.
 
 **TC1** [Add User](https://github.com/keithrfung/sound-sales/wiki/Test-Case-1-:-Add-User)
 
