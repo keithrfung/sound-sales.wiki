@@ -9,14 +9,14 @@ A user will ...
 **PreCondition -** (1) Tester must be logged out. 
 
 1. Navigate to **[Sound Sales Site](https://sound-sales.herokuapp.com)**
-2. Login as Sales using email: '' & password: 'password'
+2. Login as Sales using email: 'FIXME' & password: 'password'
 3. Select **Commissions**
 
-**INSERT IMAGE**
+**FIXME INSERT IMAGE**
 
 **Post Condition -** *See Expected Result*
 
 ###Expected Result
 Commissions should be displayed. Result should show commissions below.
 
-**INSERT IMAGE**
+**FIXME INSERT IMAGE**
