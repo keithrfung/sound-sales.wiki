@@ -6,14 +6,20 @@ A user will ...
 
 ### Procedure
 
-**PreCondition -** ...
+**PreCondition -** (1) Tester must be logged out. 
 
-1. Fill in field Name *Input Data["Fake Name"]*
-2. Fill in filed Name *Input Data["Fake Name"]*
+1. Navigate to **[Sound Sales Site](https://sound-sales.herokuapp.com)**
+2. Login as Accounting using email: '' & password: 'password'
+3. Select **Regions** Drop-Down
+3. Select **View Regions**
+4. Select 'Edit' on any region marked as 'Mistake'; Example 'Mistake1'
+5. Replace 'Mistake' in Name to 'Area'; Example: 'Mistake1' = 'Area1'
+6. Click 'Save'
+**INSERT IMAGE**
 
 **Post Condition -** *See Expected Result*
 
 ###Expected Result
-User should be ...
+Region should be modified. 
 
-*Insert Image*
+**INSERT IMAGE**
