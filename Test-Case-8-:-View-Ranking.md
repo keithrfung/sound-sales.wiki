@@ -9,10 +9,10 @@ A user will ...
 **PreCondition -** (1) Tester must be logged out. 
 
 1. Navigate to **[Sound Sales Site](https://sound-sales.herokuapp.com)**
-2. Login as Sales using email: '' & password: 'password'
+2. Login as Sales using email: 'FIXME' & password: 'password'
 3. Select **Ranking**
 
-**INSERT IMAGE**
+**FIXME INSERT IMAGE**
 
 **Post Condition -** *See Expected Result*
 
@@ -20,4 +20,4 @@ A user will ...
 Commissions should be displayed. Result should show commissions below. 
 Users should be order by having the most sales. 
 
-**INSERT IMAGE**
+**FIXME INSERT IMAGE**
