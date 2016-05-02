@@ -11,9 +11,6 @@ A user will ...
 1. Navigate to **[Sound Sales Site](https://sound-sales.herokuapp.com)**
 2. Login as Sales => *Input:* [email: '', password: 'password' ]
 3. Select **Sales** Drop-Down
-
-**INSERT IMAGE**
-
 4. Select **View Sales**
 5. Select Edit on sale created in TC 2; Use date to verify
 6. Edit **Quantity** to 10 ; Subtotal should update to '', Total should update to ''
