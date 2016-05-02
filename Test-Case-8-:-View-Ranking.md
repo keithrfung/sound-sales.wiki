@@ -1,6 +1,6 @@
 ###Description
 
-A user will ...
+A user will login as a sales person and check their ranking
 
 > User Story 16: As a Sales Person, I want to view my sales ranking so I can work competitively
 
