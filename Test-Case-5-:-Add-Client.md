@@ -1,6 +1,6 @@
 ###Description
 
-A user will ...
+A user will login as an accountant and add a client.
 
 > User Story 5: As Accountant, I want to add a new client so I can keep track of clients
 
