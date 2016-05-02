@@ -6,14 +6,21 @@ A user will ...
 
 ### Procedure
 
-**PreCondition -** ...
+**PreCondition -** (1) Tester must be logged out. (2) TC2 should be completed
 
-1. Fill in field Name *Input Data["Fake Name"]*
-2. Fill in filed Name *Input Data["Fake Name"]*
+1. Navigate to **[Sound Sales Site](https://sound-sales.herokuapp.com)**
+2. Login as Accounting using email: '' & password: 'password'
+3. Select **Sales** Drop-Down
+4. Select **View Sales**
+5. Select Edit on sale created in TC 2; Use date to verify
+6. Edit **Quantity** to 10 ; Subtotal should update to '', Total should update to ''
+7. Click **Save**
+
+**INSERT IMAGE**
 
 **Post Condition -** *See Expected Result*
 
 ###Expected Result
-User should be ...
+Product should be added. There will be a confirmation and page to display the product. The information should match your input. 
 
-*Insert Image*
+**INSERT IMAGE**
