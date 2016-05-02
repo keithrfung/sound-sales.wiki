@@ -8,13 +8,21 @@ A user will login to Harry HumanResources and add a user to the system.
 
 **PreCondition -** Ideally, user does not exist in system* 
 
-1. Fill in field Name *Input Data["Fake Name"]*
-2. Fill in filed Name *Input Data["Fake Name"]*
+1. Navigate to **[Sound Sales Site](sound-sales.herokuapp.com)**
+2. Login as Human Resources => **Input:** [email: "", password: "password" ]
+3. Select **Users** Drop-Down
+4. Select **Add User**
+5. Enter First Name
+5. Enter First Name
+5. Enter First Name
+5. Enter First Name
+5. Enter First Name
+5. Enter First Name
 
 **Post Condition -** *See Expected Result*
 
 ###Expected Result
 User should be added to application
 
+There should be a confirmation and a preview of the user. Example below.
 *Insert Image*
-
