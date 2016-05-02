@@ -15,11 +15,11 @@ A user will ...
 **INSERT IMAGE**
 
 4. Select **Add Sale**
-5. Select **Product** '' ; Price should update to ''
-6. Enter **Quantity** 5; Subtotal should update to ''
-6. Enter **Tax** 5% ; Total should update to ''
-9. Select **Payment Type** 'Credit Card'
-10. Set'Sales Date' to current date and time
+5. Select **Product** of '' ; Price should update to ''
+6. Enter **Quantity** as 5; Subtotal should update to ''
+6. Enter **Tax** as 5% ; Total should update to ''
+9. Select **Payment Type** of 'Credit Card'
+10. Set 'Sales Date' to current date and time
 11. Click **Save**
 
 **INSERT IMAGE**
