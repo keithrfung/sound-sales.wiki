@@ -4,7 +4,7 @@ Sound Sales has a sidebar navigation system. Click an item on the sidebar on the
 
 _Note: Some features not available to all users_
 ##Logging In
-Navigate to the website link provided by your website manager. Type your **Username** and **Password** into the fields and select **Login**.  
+Navigate to the website link provided by your website manager. Type your **Email** and **Password** into the fields and select **Login**.  
 
 [[images/Login.PNG|alt=Login]]
 
