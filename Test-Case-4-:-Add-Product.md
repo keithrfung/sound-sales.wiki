@@ -18,11 +18,11 @@ A user will ...
 8. Enter **Commission Rate** as 10%
 9. Click **Save**
 
-**INSERT IMAGE**
+**FIXME INSERT IMAGE**
 
 **Post Condition -** *See Expected Result*
 
 ###Expected Result
 Product should be added. There will be a confirmation and page to display the product. The information should match your input. 
 
-**INSERT IMAGE**
+**FIXME INSERT IMAGE**
