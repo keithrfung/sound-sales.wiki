@@ -9,7 +9,7 @@ A user will ...
 **PreCondition -** (1) Tester must be logged out. 
 
 1. Navigate to **[Sound Sales Site](https://sound-sales.herokuapp.com)**
-2. Login as Sales => *Input:* [email: '', password: 'password' ]
+2. Login as Sales using email: '' & password: 'password'
 3. Select **Sales** Drop-Down
 4. Select **Add Sale**
 5. Select **Product** of '' ; Price should update to ''
