@@ -9,7 +9,7 @@ A user will ...
 **PreCondition -** (1) Tester must be logged out. (2) TC2 should be completed
 
 1. Navigate to **[Sound Sales Site](https://sound-sales.herokuapp.com)**
-2. Login as Sales => *Input:* [email: '', password: 'password' ]
+2. Login as Sales using email: '' & password: 'password'
 3. Select **Sales** Drop-Down
 4. Select **View Sales**
 5. Select Edit on sale created in TC 2; Use date to verify
