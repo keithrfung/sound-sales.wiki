@@ -1,6 +1,6 @@
 ###Description
 
-A user will ...
+A user will login as an accountant and add a product
 
 > User Story 21: As Accounting, I want to add a new product types so we can set product type specific commission rates
 
