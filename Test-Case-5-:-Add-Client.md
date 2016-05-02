@@ -9,7 +9,7 @@ A user will ...
 **PreCondition -** (1) Tester must be logged out. 
 
 1. Navigate to **[Sound Sales Site](https://sound-sales.herokuapp.com)**
-2. Login as Accounting using email: '' & password: 'password'
+2. Login as Accounting using email: 'FIXME' & password: 'password'
 3. Select **Clients** Drop-Down
 4. Select **Add Client**
 5. Enter **First Name** as your first name; Example 'John'
@@ -27,11 +27,11 @@ A user will ...
 8. Enter **Commission Rate** as 10%
 9. Click **Save**
 
-**INSERT IMAGE**
+**FIXME INSERT IMAGE**
 
 **Post Condition -** *See Expected Result*
 
 ###Expected Result
 Client should be added. There will be a confirmation and page to display the client. The information should match your input. 
 
-**INSERT IMAGE**
+**FIXME INSERT IMAGE**
