@@ -7,6 +7,7 @@ A user will ...
 ### Procedure
 
 **PreCondition -** (1) Tester must be logged out. 
+
 1. Navigate to **[Sound Sales Site](https://sound-sales.herokuapp.com)**
 2. Login as Sales => *Input:* [email: '', password: 'password' ]
 3. Select **Sales** Drop-Down
