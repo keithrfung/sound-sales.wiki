@@ -1,6 +1,6 @@
 ###Description
 
-A user will ...
+A user will login as a sales person and check their commissions.
 
 > User Story 17: As a Sales Person, I want to view my commissions so I can check my progress
 
