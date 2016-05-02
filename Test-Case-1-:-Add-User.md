@@ -20,7 +20,7 @@ A user will login to Harry HumanResources and add a user to the system.
 7. Enter **Email** as first initial and last name at sales.com Example: 'jsmith@sales.com'
 8. Enter **Password** & **Password Confirmation** => *Input:* "password"
 9. Select **Role**  => *Input:* "Sales"
-10. Enter **Region**  => *Input:* "East"
+10. Select **Region**  => *Input:* "East"
 11. Click **Save**
 
 **INSERT IMAGE**
