@@ -1,6 +1,6 @@
 ###Description
 
-A user will ...
+A user will login as a sales persona and add a sale.
 
 > User Story 14: As a Sales Person, I want to add a new sale so I can get commission
 
