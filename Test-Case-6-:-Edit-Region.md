@@ -1,6 +1,6 @@
 ###Description
 
-A user will ...
+A user will login as a accountant and edit a region with a mistaken name.
 
 > User Story 8: As Accounting, I want to update a sales region so I can change region details
 
