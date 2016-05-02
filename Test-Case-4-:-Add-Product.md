@@ -12,11 +12,11 @@ A user will ...
 2. Login as Accounting using email: '' & password: 'password'
 3. Select **Products** Drop-Down
 4. Select **Add Product**
-5. Enter **Name**
-5. Enter **Name**
-5. Enter **Name**5. Enter **Name**
-6. Edit **Quantity** to 10 ; Subtotal should update to '', Total should update to ''
-7. Click **Save**
+5. Enter **Name** as 'Windows 10'
+6. Enter **Description** as 'Better than Windows 9'
+7. Enter **Price** as $1.00
+8. Enter **Commission Rate** as 10%
+9. Click **Save**
 
 **INSERT IMAGE**
 
