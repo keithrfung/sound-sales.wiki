@@ -28,6 +28,6 @@ A user will login to Harry HumanResources and add a user to the system.
 **Post Condition -** *See Expected Result*
 
 ###Expected Result
-User should be added to application. There will be a confirmation and page to display the user. The information should match your input. 
+User should be added. There will be a confirmation and page to display the user. The information should match your input. 
 
 **INSERT IMAGE**
