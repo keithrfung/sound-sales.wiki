@@ -6,7 +6,7 @@ A user will login to Harry HumanResources and add a user to the system.
 
 ### Procedure
 
-**PreCondition -** User with your unique email does not exist in system. If so, delete user.
+**PreCondition -** (1) Tester must be logged out. (2) User with your unique email does not exist in system. If so, delete user.
 
 1. Navigate to **[Sound Sales Site](sound-sales.herokuapp.com)**
 2. Login as Human Resources => *Input:* [email: "", password: "password" ]
@@ -28,8 +28,6 @@ A user will login to Harry HumanResources and add a user to the system.
 **Post Condition -** *See Expected Result*
 
 ###Expected Result
-User should be added to application
-
-There should be a confirmation and a preview of the user. Example below.
+User should be added to application. There will be a confirmation and page to display the user. The information should match your input. 
 
 **INSERT IMAGE**
