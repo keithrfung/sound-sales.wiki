@@ -6,14 +6,17 @@ A user will ...
 
 ### Procedure
 
-**PreCondition -** ...
+**PreCondition -** (1) Tester must be logged out. 
 
-1. Fill in field Name *Input Data["Fake Name"]*
-2. Fill in filed Name *Input Data["Fake Name"]*
+1. Navigate to **[Sound Sales Site](https://sound-sales.herokuapp.com)**
+2. Login as Sales using email: '' & password: 'password'
+3. Select **Commissions**
+
+**INSERT IMAGE**
 
 **Post Condition -** *See Expected Result*
 
 ###Expected Result
-User should be ...
+Commissions should be displayed. Result should show commissions below.
 
-*Insert Image*
+**INSERT IMAGE**
