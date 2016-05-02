@@ -8,7 +8,7 @@ A user will login to Harry HumanResources and add a user to the system.
 
 **PreCondition -** (1) Tester must be logged out. (2) User with your unique email does not exist in system. If so, delete user.
 
-1. Navigate to **[Sound Sales Site](https://.sound-sales.herokuapp.com)**
+1. Navigate to **[Sound Sales Site](https://sound-sales.herokuapp.com)**
 2. Login as Human Resources => *Input:* [email: "", password: "password" ]
 3. Select **Users** Drop-Down
 
