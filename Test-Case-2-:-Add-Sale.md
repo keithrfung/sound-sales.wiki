@@ -6,21 +6,19 @@ A user will ...
 
 ### Procedure
 
-**PreCondition -** (1) Tester must be logged out. (2) User with your unique email does not exist in system. If so, delete user.
-
+**PreCondition -** (1) Tester must be logged out. 
 1. Navigate to **[Sound Sales Site](https://sound-sales.herokuapp.com)**
-2. Login as Sales => *Input:* [email: "", password: "password" ]
+2. Login as Sales => *Input:* [email: '', password: 'password' ]
 3. Select **Sales** Drop-Down
 
 **INSERT IMAGE**
 
 4. Select **Add Sale**
-5. Enter **First Name** as your *First Name* Example: 'John'
-6. Enter **Last Name** as your *Last Name* Example: 'Smith'
-7. Enter **Email** as first initial and last name at sales.com Example: 'jsmith@sales.com'
-8. Enter **Password** & **Password Confirmation** => *Input:* "password"
-9. Select **Role**  => *Input:* "Sales"
-10. Select **Region**  => *Input:* "East"
+5. Select **Product** '' ; Price should update to ''
+6. Enter **Quantity** 5; Subtotal should update to ''
+6. Enter **Tax** 5% ; Total should update to ''
+9. Select **Payment Type** 'Credit Card'
+10. Set'Sales Date' to current date and time
 11. Click **Save**
 
 **INSERT IMAGE**
@@ -28,6 +26,6 @@ A user will ...
 **Post Condition -** *See Expected Result*
 
 ###Expected Result
-User should be ...
+Sale should be added. There will be a confirmation and page to display the sale. The information should match your input. 
 
-*Insert Image*
+**INSERT IMAGE**
