@@ -11,9 +11,6 @@ A user will login to Harry HumanResources and add a user to the system.
 1. Navigate to **[Sound Sales Site](https://sound-sales.herokuapp.com)**
 2. Login as Human Resources => *Input:* [email: '', password: 'password' ]
 3. Select **Users** Drop-Down
-
-**INSERT IMAGE**
-
 4. Select **Add User**
 5. Enter **First Name** as your first name; Example: 'John'
 6. Enter **Last Name** as your last name; Example: 'Smith'
