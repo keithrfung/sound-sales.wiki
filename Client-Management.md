@@ -4,12 +4,9 @@ To add a client first select **Manage Customer**. Then select **Add New Customer
 [[images/AddCustomer_test.PNG | alt=AddCustomer]]
 
 
-Fill in the form with the customer information. When complete, click the **Submit** to add the new client. A confirmation will confirm your submission[[images/AddCustomerConfirmation.PNG | alt=Confirmation]]![](images/AddCutomerConfirmation.PNG).
+Fill in the form with the customer information. When complete, click the **Submit** to add the new client. A confirmation will confirm your submission.
 
-
-
-
-
+![](images/AddCutomerConfirmation.PNG).
 
 
 #Update Client
@@ -21,7 +18,6 @@ The **Edit Customer** form will open with the correct customer to be updated.
 ![](images/EditCustomer_test.PNG)
 
 Fill in the form with the updated customer information. When complete, click the **Submit** to update the existing customer. A confirmation will confirm your submission.
-
 
 ![](images/EditCustomerConfirmation.PNG)
 
