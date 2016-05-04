@@ -23,6 +23,7 @@ A user will login as a sales persona and add a sale.
 
 
 [[images/AddSale_test.PNG || alt=AddSale_test]]
+![](images/AddSale_test.png)
 
 **Post Condition -** *See Expected Result*
 
