@@ -20,4 +20,4 @@ A user will login as a sales person and check their ranking
 Commissions should be displayed. Result should show commissions below. 
 Users should be order by having the most sales. 
 
-**FIXME INSERT IMAGE**
+[[images/SalesRanking_test.PNG]]
