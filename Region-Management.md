@@ -22,6 +22,8 @@ Fill in the form with the updated region information. When complete, click the *
 
 ![](images/EditRegionConfirmation.png)
 
+##The Features Below Were Not Implemented in This Version
+
 #View my Team
 To view your team, first select **Manage Team**. Then select **View Team** to navigate to the list of your team members.
 
