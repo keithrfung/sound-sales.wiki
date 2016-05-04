@@ -9,7 +9,7 @@ A user will login as a accountant and edit a region with a mistaken name.
 **PreCondition -** (1) Tester must be logged out. 
 
 1. Navigate to **[Sound Sales Site](https://sound-sales.herokuapp.com)**
-2. Login as Accounting using email: 'FIXME' & password: 'password'
+2. Login as Accounting using email: 'annie@sales.com' & password: 'password'
 3. Select **Regions** Drop-Down
 3. Select **View Regions**
 4. Select **Edit** on any region marked as 'Mistake'; Example 'Mistake1'
