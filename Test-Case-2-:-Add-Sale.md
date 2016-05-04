@@ -9,10 +9,10 @@ A user will login as a sales persona and add a sale.
 **PreCondition -** (1) Tester must be logged out. 
 
 1. Navigate to **[Sound Sales Site](https://sound-sales.herokuapp.com)**
-2. Login as Sales using email: 'FIXME' & password: 'password'
+2. Login as Sales using email: 'sam@sales.com' & password: 'password'
 3. Select **Sales** Drop-Down
 4. Select **Add Sale**
-5. Select **Product** of 'FIXME' ; Price should update to 'FIXME'
+5. Select **Product** of 'Microsoft Word 2016' ; Price should update to 'FIXME'
 6. Enter **Quantity** as 5; Subtotal should update to 'FIXME'
 6. Enter **Tax** as 5% ; Total should update to 'FIXME'
 9. Select **Payment Type** of 'Credit Card'
