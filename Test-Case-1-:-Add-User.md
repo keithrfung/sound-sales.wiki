@@ -28,4 +28,4 @@ A user will login to Harry HumanResources and add a user to the system.
 ###Expected Result
 User should be added. There will be a confirmation and page to display the user. The information should match your input. 
 
-**FIXME INSERT IMAGE**
+[[images/AddUser_test1.png || alt=AddUser_test1]]
