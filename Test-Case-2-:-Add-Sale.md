@@ -21,14 +21,14 @@ A user will login as a sales persona and add a sale.
 10. Set **Sales Date** to current date and time
 11. Click **Save**
 
-**FIXME INSERT IMAGE**
-[[images/AddNewUser.PNG || alt=AddNewUser]]
+
+[[images/AddSale_test.PNG || alt=AddSale_test]]
 
 **Post Condition -** *See Expected Result*
 
 ###Expected Result
 Sale should be added. There will be a confirmation and page to display the sale. The information should match your input.
-Subtotal should be: FIXME
-Total should be: FIXME
+Subtotal should be: $500.00
+Total should be: $525.00
  
-**FIXME INSERT IMAGE**
+[[images/AddSale_test1.PNG || alt=AddSale_test1]]
