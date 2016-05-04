@@ -1,11 +1,11 @@
 #Add Sale
 To add a sale first select **Manage Sales**. Then select **Enter New Sale** to navigate to the correct page.
 
-[[images/AddSale_test.PNG]]
+![](images/AddSale_test.png)
 
 Fill in the form with the sale information. When complete, click the **Submit** to add the new sale. A confirmation will confirm your submission.
 
-[[images/AddSaleConfirmation.PNG]]
+![](images/AddSalesConfirmation.png)
 
 #Update Sale
 To update a sale first select **Manage Sales**. Then select **View Sales** to navigate to the list of sales. Then double click the sale to edit the sale.
@@ -23,7 +23,7 @@ Fill in the form with the updated sale information. When complete, click the **S
 #View Ranking
 To view your ranking, first select **View Reports**. Then select **Sales Ranking** to navigate to the ranking list.
 
-[[images/SalesRanking.PNG]]
+![](images/SalesRanking_test.PNG)
 
 #View Commissions
 Navigate to the **Dashboard** using the sidebar. 
@@ -33,7 +33,7 @@ The total commissions will be shown in green on the main dashboard.
  
 To see a table view, select **View Commissions**.
 
-[[images/CommissionsTable.PNG]]
+![](images/CommissionsTable_test.PNG)
 
 #Update Commission Rates
 To add a client first select **Manage Product**. Then select **View Products** to navigate to the list of products. Then double click the customer to edit the product.
