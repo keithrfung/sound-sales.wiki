@@ -17,7 +17,7 @@ A user will login as a sales person and check their ranking
 **Post Condition -** *See Expected Result*
 
 ###Expected Result
-Commissions should be displayed. Result should show commissions below. 
+Ranking should be displayed. Result should show commissions below. 
 Users should be order by having the most sales. 
 
 [[images/SalesRanking_test.PNG]]
