@@ -1,4 +1,4 @@
-###Description
+![](images/AddUser_test.png)###Description
 
 A user will login as an accountant and add a product
 
@@ -19,7 +19,7 @@ A user will login as an accountant and add a product
 9. Click **Save**
 
 ![](images/AddProduct_test.png)
-
+![](images/AddUser_test.png)
 
 **Post Condition -** *See Expected Result*
 
