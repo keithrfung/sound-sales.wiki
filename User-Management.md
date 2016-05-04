@@ -3,7 +3,7 @@ To start the system, users will have to be added. If this is your first log-in t
 ##Add New User
 To add a user first select **Manage Users**. Then select **Add New User** to navigate to the correct page.
 
-[[images/AddNewUser_test.PNG || alt=AddNewUser]]
+![](images/AddNewUser_test.png)
 
 Fill in the form with the user information. When complete, click the **Submit** to add the new user. A confirmation will confirm your submission.
 
@@ -17,7 +17,6 @@ To update a user first select **Manage Users**. Then select **View Users** to na
 
 The **Edit User** form will open with the correct user to be updated.
 
-[[images/EditUser_test.PNG || alt=EditUser]]
 ![](images/EditUser_test.png)
 
 Fill in the form with the updated user information. When complete, click the **Submit** to update the existing user. A confirmation will confirm your submission.
