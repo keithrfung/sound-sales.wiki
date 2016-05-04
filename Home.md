@@ -4,7 +4,7 @@ If you can't remember what you want, use the search bar to filter.
 
 ![](images/Sidebar.png)
 ![](images/Sidebar.png)
-[[images/AddNewUser.PNG || alt=AddNewUser]]
+[[images/Sidebar.PNG || alt=Sidebar]]
 
 
 _Note: Some features not available to all users_
