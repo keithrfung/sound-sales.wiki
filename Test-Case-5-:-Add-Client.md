@@ -12,7 +12,7 @@ A user will login as an accountant and add a client.
 2. Login as Accounting using email: 'annie@sales.com' & password: 'password'
 3. Select **Clients** Drop-Down
 4. Select **Add Client**
-5. Enter **Name** as 'Company A'
+5. Enter **Name** as 'Company'
 5. Enter **Phone** as '0123456789'
 5. Enter **Address Line 1** as '8000 York Road'
 5. Skip **Address Line 2**  
