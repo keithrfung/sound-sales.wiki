@@ -16,11 +16,11 @@ To update a region first select **Manage Region**. Then select **View Regions** 
 
 The **Edit Region** form will open with the correct region to be updated.
 
-[[images/EditRegion.PNG | alt=EditRegion]]
+[[images/EditRegion_test.PNG | alt=EditRegion]]
 
 Fill in the form with the updated region information. When complete, click the **Submit** to update the existing region. A confirmation will confirm your submission.
 
-[[images/Confirmation.PNG | alt=Confirmation]]
+[[images/EditRegionConfirmation.PNG | alt=Confirmation]]
 
 #View my Team
 To view your team, first select **Manage Team**. Then select **View Team** to navigate to the list of your team members.
