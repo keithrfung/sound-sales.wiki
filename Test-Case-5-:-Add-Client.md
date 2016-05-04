@@ -22,7 +22,7 @@ A user will login as an accountant and add a client.
 5. Enter **Country** as 'United State'
 9. Click **Save**
 
-[[(images/AddCustomer_test.png)]]
+[[images/AddCustomer_test.PNG]]
 
 **Post Condition -** *See Expected Result*
 
