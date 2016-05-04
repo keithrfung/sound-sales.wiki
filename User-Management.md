@@ -3,8 +3,8 @@ To start the system, users will have to be added. If this is your first log-in t
 ##Add New User
 To add a user first select **Manage Users**. Then select **Add New User** to navigate to the correct page.
 
-![](images/AddNewUser_test.png)
-[[images/AddNewUser_test.PNG || alt=AddNewUser]]
+![](images/AddUser_test.png)
+
 
 Fill in the form with the user information. When complete, click the **Submit** to add the new user. A confirmation will confirm your submission.
 
