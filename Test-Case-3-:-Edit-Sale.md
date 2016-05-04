@@ -9,11 +9,11 @@ A user will edit their existing sale from TC2
 **PreCondition -** (1) Tester must be logged out. (2) TC2 should be completed
 
 1. Navigate to **[Sound Sales Site](https://sound-sales.herokuapp.com)**
-2. Login as Sales using email: 'FIXME' & password: 'password'
+2. Login as Sales using email: 'sam@sales.com' & password: 'password'
 3. Select **Sales** Drop-Down
 4. Select **View Sales**
-5. Select Edit on sale created in TC 2; Use date to verify
-6. Edit **Quantity** to 10 ; Subtotal should update to 'FIXME', Total should update to 'FIXME'
+5. Select **Edit** on sale created in TC 2; Use date and Name to verify
+6. Edit **Quantity** to 10 ;
 7. Click **Save**
 
 **INSERT IMAGE**
