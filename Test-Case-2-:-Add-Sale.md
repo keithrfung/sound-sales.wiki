@@ -22,6 +22,7 @@ A user will login as a sales persona and add a sale.
 11. Click **Save**
 
 **FIXME INSERT IMAGE**
+[[images/AddNewUser.PNG || alt=AddNewUser]]
 
 **Post Condition -** *See Expected Result*
 
