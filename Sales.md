@@ -5,7 +5,7 @@ To add a sale first select **Manage Sales**. Then select **Enter New Sale** to n
 
 Fill in the form with the sale information. When complete, click the **Submit** to add the new sale. A confirmation will confirm your submission.
 
-![](images/AddSalesConfirmation.png)
+![](images/AddSaleConfirmation.png)
 
 #Update Sale
 To update a sale first select **Manage Sales**. Then select **View Sales** to navigate to the list of sales. Then double click the sale to edit the sale.
