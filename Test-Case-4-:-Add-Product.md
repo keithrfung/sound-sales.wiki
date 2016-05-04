@@ -18,7 +18,7 @@ A user will login as an accountant and add a product
 8. Enter **Commission Rate** as 10%
 9. Click **Save**
 
-![](images/AddProduct_test.png)
+[[images/AddProduct_test.PNG]]
 ![](images/AddUser_test.png)
 
 **Post Condition -** *See Expected Result*
