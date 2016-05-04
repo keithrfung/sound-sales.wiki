@@ -23,7 +23,7 @@ Fill in the form with the updated product information. When complete, click the 
 
 
 
-##**The Following Features Have Not Been Implemented In This Version**
+##**The Following Features Have Not Been Implemented For The Accounting Role In This Version**
 Accounting reports are typically navigated to by dashboard, alternatively the sidebar can be used as well. Select View Reports and the Total Commissions or Total Sales.
 
 #View Company's Total Commissions 
