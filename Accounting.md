@@ -21,9 +21,6 @@ Navigate to the **Dashboard** using the sidebar. The total sales will be shown i
 
 [[images/ViewSales.PNG]]
 
-The timeline sales graph assist in further interpretation of the sales data.
-
-[[images/SalesTimeline.PNG]]
 
 #Add Product Type
 To add a client first select **Manage Product**. Then select **Add New Product** to navigate to the correct page.
