@@ -26,4 +26,4 @@ A user will login as an accountant and add a product
 ###Expected Result
 Product should be added. There will be a confirmation and page to display the product. The information should match your input. 
 
-![](images/AddProduct_test1.png)
+[[images/AddProduct_test1.PNG]]
