@@ -21,7 +21,7 @@ A user will login to Harry HumanResources and add a user to the system.
 11. Click **Save**
 
 **FIXME INSERT IMAGE**
-
+[[images/AddUser_test.PNG || alt=AddUser_test]]
 **Post Condition -** *See Expected Result*
 
 ###Expected Result
