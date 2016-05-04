@@ -9,7 +9,7 @@ The total commissions will be shown in green on the main dashboard.
  
 To see a table view, select **View Commissions**.
 
-[[images/CommissionsTable.PNG]]
+[[images/CommissionsTable_test.PNG]]
 
 #View Company's Total Sales
 Navigate to the **Dashboard** using the sidebar. The total sales will be shown in yellow on the main dashboard.
