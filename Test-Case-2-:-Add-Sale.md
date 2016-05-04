@@ -12,10 +12,12 @@ A user will login as a sales persona and add a sale.
 2. Login as Sales using email: 'sam@sales.com' & password: 'password'
 3. Select **Sales** Drop-Down
 4. Select **Add Sale**
-5. Select **Product** of 'Microsoft Word 2016' ; Price should update to 'FIXME'
-6. Enter **Quantity** as 5; Subtotal should update to 'FIXME'
-6. Enter **Tax** as 5% ; Total should update to 'FIXME'
-9. Select **Payment Type** of 'Credit Card'
+5. Select **Salesperson** of 'Sam Salesperson'
+6. Select **Client** of 'Allied Corporation'
+7. Select **Product** of 'Microsoft Word 2016'
+8. Enter **Quantity** as 5;
+9. Enter **Tax** as 5% ;
+10. Select **Payment Type** of 'Credit Card'
 10. Set 'Sales Date' to current date and time
 11. Click **Save**
 
@@ -24,6 +26,8 @@ A user will login as a sales persona and add a sale.
 **Post Condition -** *See Expected Result*
 
 ###Expected Result
-Sale should be added. There will be a confirmation and page to display the sale. The information should match your input. 
-
+Sale should be added. There will be a confirmation and page to display the sale. The information should match your input.
+Subtotal should be: FIXME
+Total should be: FIXME
+ 
 **FIXME INSERT IMAGE**
