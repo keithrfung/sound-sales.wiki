@@ -19,7 +19,7 @@ A user will login as an accountant and add a product
 9. Click **Save**
 
 ![](images/AddProduct_test.png)
-[[images/AddProduct_test.png || alt=AddProduct_test]]
+
 
 **Post Condition -** *See Expected Result*
 
