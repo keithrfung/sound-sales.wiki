@@ -18,7 +18,7 @@ A user will login as a sales persona and add a sale.
 8. Enter **Quantity** as 5;
 9. Enter **Tax** as 5% ;
 10. Select **Payment Type** of 'Credit Card'
-10. Set 'Sales Date' to current date and time
+10. Set **Sales Date** to current date and time
 11. Click **Save**
 
 **FIXME INSERT IMAGE**
