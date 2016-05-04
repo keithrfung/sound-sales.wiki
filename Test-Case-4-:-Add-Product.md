@@ -1,4 +1,4 @@
-![](images/AddUser_test.png)###Description
+###Description
 
 A user will login as an accountant and add a product
 
