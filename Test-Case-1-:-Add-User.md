@@ -22,6 +22,7 @@ A user will login to Harry HumanResources and add a user to the system.
 
 **FIXME INSERT IMAGE**
 [[images/AddUser_test.PNG || alt=AddUser_test]]
+![](images/AddUser_test.png)
 **Post Condition -** *See Expected Result*
 
 ###Expected Result
