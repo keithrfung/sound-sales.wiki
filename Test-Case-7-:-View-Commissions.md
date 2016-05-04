@@ -19,4 +19,4 @@ A user will login as a sales person and check their commissions.
 ###Expected Result
 Commissions should be displayed. Result should show commissions below.
 
-[[images/CommissionsTable_test1.PNG]]
+[[images/CommissionsTable_test.PNG]]
