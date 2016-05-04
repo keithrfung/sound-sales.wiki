@@ -18,6 +18,7 @@ To update a user first select **Manage Users**. Then select **View Users** to na
 The **Edit User** form will open with the correct user to be updated.
 
 [[images/EditUser_test.PNG || alt=EditUser]]
+![](images/EditUser_test.png)
 
 Fill in the form with the updated user information. When complete, click the **Submit** to update the existing user. A confirmation will confirm your submission.
 
