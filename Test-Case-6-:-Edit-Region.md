@@ -15,6 +15,7 @@ A user will login as a accountant and edit a region with a mistaken name.
 4. Select **Edit** on any region marked as 'Mistake'; Example 'Mistake1'
 5. Replace 'Mistake' in Name to 'Area'; Example: 'Mistake1' = 'Area1'
 6. Click 'Save'
+
 **FIXME INSERT IMAGE**
 
 **Post Condition -** *See Expected Result*
