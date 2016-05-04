@@ -5,6 +5,7 @@ Navigate to the **Dashboard** using the sidebar.
 The total commissions will be shown in green on the main dashboard. 
 
 ![](C:\Users\Deane\Documents\GitHub\sound-sales.wiki\images\CommissionsTable_test.PNG)
+[[images/CommissionsTable.PNG || alt=CommissionsTable]]
  
 To see a table view, select **View Commissions**.
 
@@ -14,10 +15,11 @@ To see a table view, select **View Commissions**.
 Navigate to the **Dashboard** using the sidebar. The total sales will be shown in yellow on the main dashboard.
 
 ![](C:\Users\Deane\Documents\GitHub\sound-sales.wiki\images\SalesRanking_test.PNG)
+[[images/SalesRanking.PNG || alt=SalesRanking]]
 
  To see a table view, select **View Sales**.
 
-[[images/SalesTable.PNG]]
+[[images/ViewSales.PNG]]
 
 The timeline sales graph assist in further interpretation of the sales data.
 
@@ -30,7 +32,7 @@ To add a client first select **Manage Product**. Then select **Add New Product**
 
 Fill in the form with the product information. When complete, click the **Submit** to add the new product type. A confirmation will confirm your submission.
 
-[[images/Confirmation.PNG]]
+[[images/AddProductConfirmation.PNG]]
 
 
 #Update Product Type
@@ -44,4 +46,4 @@ The **Update Product** form will open with the correct product to be updated.
 
 Fill in the form with the updated product information. When complete, click the **Submit** to update the existing product. A confirmation will confirm your submission.
 
-[[images/Confirmation.PNG]]
+[[images/EditProductConfirmation.PNG]]
