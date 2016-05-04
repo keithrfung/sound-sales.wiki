@@ -14,11 +14,11 @@ To update a sale first select **Manage Sales**. Then select **View Sales** to na
 
 The **Edit Sale** form will open with the correct region to be updated.
 
-[[images/EditSale_test.PNG]]
+![](images/EditSale_test.png)
 
 Fill in the form with the updated sale information. When complete, click the **Submit** to update the existing sale. A confirmation will confirm your submission.
 
-[[images/EditSaleConfirmation.PNG]]
+![](images/EditSaleConfirmation.png)
 
 #View Ranking
 To view your ranking, first select **View Reports**. Then select **Sales Ranking** to navigate to the ranking list.
