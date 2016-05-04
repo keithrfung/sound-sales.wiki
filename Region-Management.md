@@ -20,7 +20,7 @@ The **Edit Region** form will open with the correct region to be updated.
 
 Fill in the form with the updated region information. When complete, click the **Submit** to update the existing region. A confirmation will confirm your submission.
 
-[[images/EditRegionConfirmation.PNG | alt=Confirmation]]
+![](images/EditRegionConfirmation.png)
 
 #View my Team
 To view your team, first select **Manage Team**. Then select **View Team** to navigate to the list of your team members.
