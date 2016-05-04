@@ -7,7 +7,7 @@ To add a region first select **Manage Region**. Then select **Add New Region** t
 
 Fill in the form with the region information. When complete, click the **Submit** to add the new region. A confirmation will confirm your submission.
 
-[[images/Confirmation.PNG | alt=Confirmation]]
+[[images/AddRegionConfirmation.PNG | alt=Confirmation]]
 
 #Update Sales Region
 To update a region first select **Manage Region**. Then select **View Regions** to navigate to the list of regions. Then double click the region to edit the region.
