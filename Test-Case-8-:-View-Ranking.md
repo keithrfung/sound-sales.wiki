@@ -12,7 +12,7 @@ A user will login as a sales person and check their ranking
 2. Login as Sales using email: 'sam@sales.com' & password: 'password'
 3. Select **Ranking**
 
-**FIXME INSERT IMAGE**
+![](images/Dashboard.PNG)
 
 **Post Condition -** *See Expected Result*
 
