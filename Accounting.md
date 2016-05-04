@@ -15,7 +15,7 @@ To see a table view, select **View Commissions**.
 Navigate to the **Dashboard** using the sidebar. The total sales will be shown in yellow on the main dashboard.
 
 ![](C:\Users\Deane\Documents\GitHub\sound-sales.wiki\images\SalesRanking_test.PNG)
-[[images/SalesMetric.PNG || alt=SalesMetric]]
+[[images/SaleMetric.PNG || alt=SaleMetric]]
 
  To see a table view, select **View Sales**.
 
