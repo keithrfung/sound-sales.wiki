@@ -14,7 +14,7 @@ To see a table view, select **View Commissions**.
 #View Company's Total Sales
 Navigate to the **Dashboard** using the sidebar. The total sales will be shown in yellow on the main dashboard.
 
-![](C:\Users\Deane\Documents\GitHub\sound-sales.wiki\images\SalesRanking_test.PNG)
+
 [[images/SaleMetric.PNG || alt=SaleMetric]]
 
  To see a table view, select **View Sales**.
@@ -29,7 +29,7 @@ To add a client first select **Manage Product**. Then select **Add New Product**
 
 Fill in the form with the product information. When complete, click the **Submit** to add the new product type. A confirmation will confirm your submission.
 
-[[images/AddProductConfirmation.PNG]]
+[[images/AddProductConfirmation.PNG || alt=AddProductConfirmation]]
 
 
 #Update Product Type
