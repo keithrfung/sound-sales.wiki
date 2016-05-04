@@ -29,7 +29,7 @@ To add a client first select **Manage Product**. Then select **Add New Product**
 
 Fill in the form with the product information. When complete, click the **Submit** to add the new product type. A confirmation will confirm your submission.
 
-[[images/AddProductConfirmation.PNG || alt=AddProductConfirmation]]
+[[images/AddProductConfirmation.png || alt=AddProductConfirmation]]
 
 
 #Update Product Type
