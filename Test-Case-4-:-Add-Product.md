@@ -18,11 +18,11 @@ A user will login as an accountant and add a product
 8. Enter **Commission Rate** as 10%
 9. Click **Save**
 
-**FIXME INSERT IMAGE**
+![](images/AddProduct_test.png)
 
 **Post Condition -** *See Expected Result*
 
 ###Expected Result
 Product should be added. There will be a confirmation and page to display the product. The information should match your input. 
 
-**FIXME INSERT IMAGE**
+![](images/AddProduct_test1.png)
