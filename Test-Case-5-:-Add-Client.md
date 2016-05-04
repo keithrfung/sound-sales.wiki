@@ -29,4 +29,4 @@ A user will login as an accountant and add a client.
 ###Expected Result
 Client should be added. There will be a confirmation and page to display the client. The information should match your input. 
 
-**FIXME INSERT IMAGE**
+[[images/AddCustomer_test1.PNG]]
