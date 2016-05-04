@@ -9,7 +9,7 @@ A user will login as an accountant and add a client.
 **PreCondition -** (1) Tester must be logged out. 
 
 1. Navigate to **[Sound Sales Site](https://sound-sales.herokuapp.com)**
-2. Login as Accounting using email: 'FIXME' & password: 'password'
+2. Login as Accounting using email: 'annie@sales.com' & password: 'password'
 3. Select **Clients** Drop-Down
 4. Select **Add Client**
 5. Enter **First Name** as your first name; Example 'John'
