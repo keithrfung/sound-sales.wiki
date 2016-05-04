@@ -12,11 +12,11 @@ A user will login as a sales person and check their commissions.
 2. Login as Sales using email: 'sam@sales.com' & password: 'password'
 3. Select **Commissions**
 
-![](images/CommissionsTable_test.png)
+[[images/CommissionsTable_test.PNG]]
 
 **Post Condition -** *See Expected Result*
 
 ###Expected Result
 Commissions should be displayed. Result should show commissions below.
 
-**FIXME INSERT IMAGE**
+[[images/CommissionsTable_test1.PNG]]
