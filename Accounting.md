@@ -38,7 +38,7 @@ To add a client first select **Manage Product**. Then select **View Products** t
 
 The **Update Product** form will open with the correct product to be updated.
 
-[[images/UpdateProduct_test.PNG]]
+[[images/EditProduct.PNG]]
 
 Fill in the form with the updated product information. When complete, click the **Submit** to update the existing product. A confirmation will confirm your submission.
 
