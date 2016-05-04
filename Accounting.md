@@ -4,7 +4,7 @@ Accounting reports are typically navigated to by dashboard, alternatively the si
 Navigate to the **Dashboard** using the sidebar. 
 The total commissions will be shown in green on the main dashboard. 
 
-[[images/CommissionsTable_test.PNG || alt=CommissionsTable_test]]
+[[images/CommissionsMetric.PNG || alt=CommissionsMetric]]
  
 To see a table view, select **View Commissions**.
 
