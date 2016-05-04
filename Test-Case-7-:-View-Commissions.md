@@ -9,7 +9,7 @@ A user will login as a sales person and check their commissions.
 **PreCondition -** (1) Tester must be logged out. 
 
 1. Navigate to **[Sound Sales Site](https://sound-sales.herokuapp.com)**
-2. Login as Sales using email: 'FIXME' & password: 'password'
+2. Login as Sales using email: 'sam@sales.com' & password: 'password'
 3. Select **Commissions**
 
 **FIXME INSERT IMAGE**
