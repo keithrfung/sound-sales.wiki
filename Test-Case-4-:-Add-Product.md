@@ -9,7 +9,7 @@ A user will login as an accountant and add a product
 **PreCondition -** (1) Tester must be logged out. 
 
 1. Navigate to **[Sound Sales Site](https://sound-sales.herokuapp.com)**
-2. Login as Accounting using email: '' & password: 'password'
+2. Login as Accounting using email: 'annie@sales.com' & password: 'password'
 3. Select **Products** Drop-Down
 4. Select **Add Product**
 5. Enter **Name** as 'Windows 10'
