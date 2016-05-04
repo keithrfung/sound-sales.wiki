@@ -16,11 +16,11 @@ A user will login as a accountant and edit a region with a mistaken name.
 5. Replace 'Mistake' in Name to 'Area'; Example: 'Mistake1' = 'Area1'
 6. Click 'Save'
 
-![](images/EditRegion_test.png)
+[[images/EditRegion_test.PNG]]
 
 **Post Condition -** *See Expected Result*
 
 ###Expected Result
 Region should be modified. There will be a confirmation and page to display the region. The information should match your input. 
 
-**FIXME INSERT IMAGE**
+[[images/EditRegion_test1.PNG]]
