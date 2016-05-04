@@ -22,7 +22,6 @@ A user will login as a sales persona and add a sale.
 11. Click **Save**
 
 
-[[images/AddSale_test.PNG || alt=AddSale_test]]
 ![](images/AddSale_test.png)
 
 **Post Condition -** *See Expected Result*
@@ -32,4 +31,4 @@ Sale should be added. There will be a confirmation and page to display the sale.
 Subtotal should be: $500.00
 Total should be: $525.00
  
-[[images/AddSale_test1.PNG || alt=AddSale_test1]]
+![](images/AddSale_test1.png)
