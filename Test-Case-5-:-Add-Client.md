@@ -18,12 +18,8 @@ A user will login as an accountant and add a client.
 5. Skip **Address Line 2**  
 5. Enter **City** as 'Towson'
 5. Enter **State** as 'MD'
-5. Enter **Country** as 'United State'
 5. Enter **Zipcode** as '21252'
-5. Enter **First Name** as 'Windows 10'
-6. Enter **Description** as 'Better than Windows 9'
-7. Enter **Price** as $1.00
-8. Enter **Commission Rate** as 10%
+5. Enter **Country** as 'United State'
 9. Click **Save**
 
 **FIXME INSERT IMAGE**
