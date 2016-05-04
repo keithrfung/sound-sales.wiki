@@ -5,7 +5,7 @@ Navigate to the **Dashboard** using the sidebar.
 The total commissions will be shown in green on the main dashboard. 
 
 ![](C:\Users\Deane\Documents\GitHub\sound-sales.wiki\images\CommissionsTable_test.PNG)
-[[images/CommissionsTable.PNG || alt=CommissionsTable]]
+[[images/CommissionMetric.PNG || alt=CommissionMetric]]
  
 To see a table view, select **View Commissions**.
 
@@ -15,7 +15,7 @@ To see a table view, select **View Commissions**.
 Navigate to the **Dashboard** using the sidebar. The total sales will be shown in yellow on the main dashboard.
 
 ![](C:\Users\Deane\Documents\GitHub\sound-sales.wiki\images\SalesRanking_test.PNG)
-[[images/SalesRanking.PNG || alt=SalesRanking]]
+[[images/SalesMetric.PNG || alt=SalesMetric]]
 
  To see a table view, select **View Sales**.
 
