@@ -12,7 +12,7 @@ A user will login as a accountant and edit a region with a mistaken name.
 2. Login as Accounting using email: 'FIXME' & password: 'password'
 3. Select **Regions** Drop-Down
 3. Select **View Regions**
-4. Select 'Edit' on any region marked as 'Mistake'; Example 'Mistake1'
+4. Select **Edit** on any region marked as 'Mistake'; Example 'Mistake1'
 5. Replace 'Mistake' in Name to 'Area'; Example: 'Mistake1' = 'Area1'
 6. Click 'Save'
 **FIXME INSERT IMAGE**
