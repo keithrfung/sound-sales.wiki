@@ -16,11 +16,11 @@ A user will edit their existing sale from TC2
 6. Edit **Quantity** to 10 ;
 7. Click **Save**
 
-**INSERT IMAGE**
+![](images/EditSale_test.png)
 
 **Post Condition -** *See Expected Result*
 
 ###Expected Result
 Sale should be modified. There will be a confirmation and page to display the sale. The information should match your input. 
 
-**INSERT IMAGE**
+![](images/EditSale_test1.png)
