@@ -25,7 +25,7 @@ Navigate to the **Dashboard** using the sidebar. The total sales will be shown i
 #Add Product Type
 To add a client first select **Manage Product**. Then select **Add New Product** to navigate to the correct page.
 
-[[images/AddProduct.PNG]]
+[[images/AddProduct_test.PNG]]
 
 Fill in the form with the product information. When complete, click the **Submit** to add the new product type. A confirmation will confirm your submission.
 
